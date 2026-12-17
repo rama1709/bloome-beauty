@@ -1,0 +1,7 @@
+Taruh video iklan di folder ini dengan nama persis:
+
+  ysl.mp4    -> diputar saat produk YSL dipencet
+  dior.mp4   -> diputar saat produk Dior dipencet
+
+Saran: format MP4 (H.264), 10-20 detik, di bawah 15 MB.
+Jika file tidak ada, halaman langsung menuju produk tanpa video.
